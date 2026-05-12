@@ -20,8 +20,8 @@
   "devDependencies": {
     "firebase-functions-test": "^0.1.7",
     "@types/jest": "^24.0.18",
-    "jest": "^24.9.0",
-    "ts-jest": "^24.1.0"
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.9"
   },
   "engines": {
     "node": "16"
