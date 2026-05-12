@@ -23,12 +23,12 @@
   "author": "Jan Wyszynski <wyszynski@google.com>",
   "license": "Apache-2.0",
   "dependencies": {
-    "@google-cloud/bigquery": "^4.7.0",
-    "@google-cloud/resource-manager": "^3.0.0",
+    "@google-cloud/bigquery": "^8.3.1",
+    "@google-cloud/resource-manager": "^6.2.2",
     "firebase-admin": "^11.4.1",
     "firebase-functions": "^3.13.2",
     "generate-schema": "^2.6.0",
-    "inquirer": "^6.4.0",
+    "inquirer": "^13.4.3",
     "lodash": "^4.17.14",
     "node-fetch": "^2.6.1",
     "sql-formatter": "^2.3.3",
@@ -40,10 +40,10 @@
     "typescript": "^4.9.4",
     "rimraf": "^2.6.3",
     "nyc": "^14.0.0",
-    "jest": "^24.9.0",
+    "jest": "^30.4.2",
     "chai": "^4.2.0",
     "ts-node": "^7.0.1",
-    "ts-jest": "^24.1.0",
+    "ts-jest": "^29.4.9",
     "@types/jest": "^24.0.18",
     "@types/chai": "^4.1.6"
   }
